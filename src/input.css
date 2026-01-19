@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+    /* container Part */
+    --spacing-mycontainer: 1170px; 
+    /* container Part */
+    /* Font Family Start */
+    --font-poppins: "Poppins", "sans-serif"; 
+    --font-garamond: "EB Garamond", "serif"; 
+    /* Font Family End */
+    /* color customization */
+     --color-col1: #B68C5A;
+    --color-col2: #414040;
+    --color-col3: #707070;
+    --color-col4: #E7E7E7;
+    --color-col5: #F3F3F3;
+    --color-col6: #CFCFCF;
+
+
+
+
+     /* color customization */
+
+}
+
