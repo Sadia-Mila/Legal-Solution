@@ -24,9 +24,9 @@
 }
 
 /* Hide horizontal scrollbar */
-@layer base {
+
   body {
-    @apply overflow-x-hidden;
+    overflow-x :hidden;
   }
-}
+
 
